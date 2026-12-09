@@ -16,7 +16,7 @@ knitr::opts_chunk$set(
 
 # Background
 
-This package is develop for users who would like to use (or generate) fake PIP data in several formats (raw or cache) and for different distribution types (micro, group, bin or imputed). Also, the package has a main 
+Use the bundled synthetic surveys to test code against raw and cached PIP data. The examples below calculate weighted means and show how to create a small release folder for integration tests.
 
 ```{r setup}
 library(pipfaker)
