@@ -1,0 +1,55 @@
+url: https://pip-technical-team.github.io/pipfaker/
+template:
+  bootstrap: 5
+  bslib:
+    primary: '#7A3B48'
+    navbar-bg: '#102a43'
+home:
+  title: Generate synthetic PIP test data
+  description: Create synthetic fixtures for supported distribution and storage formats, and use
+    them to exercise development and testing workflows.
+navbar:
+  light_switch: false
+  bg: dark
+  type: dark
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+    - ecosystem
+    right:
+    - search
+    - github
+  components:
+    ecosystem:
+      text: PIP ecosystem
+      href: https://pip-technical-team.github.io/metapip/
+reference:
+- title: Release fixtures
+  contents:
+  - fk_pip
+- title: Synthetic data
+  contents:
+  - datt
+  - fk_cache_bin
+  - fk_cache_bin_gen
+  - fk_cache_group
+  - fk_cache_group_gen
+  - fk_cache_imputed
+  - fk_cache_imputed_gen
+  - fk_cache_micro
+  - fk_cache_micro_gen
+  - fk_micro
+  - fk_micro_gen
+  - fk_svy_gen_load
+  - fk_uniq
+- title: Other functions and data
+  contents:
+  - copy_dirs
+  - del_files
+  - gen_welf
+  - is_remote_installed
+  - load_files_pip
+  - load_svys

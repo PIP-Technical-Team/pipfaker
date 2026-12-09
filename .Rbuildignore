@@ -5,3 +5,5 @@
 ^data-raw$
 ^LICENSE\.md$
 ^README\.Rmd$
+^pkgdown$
+^_pkgdown\.yml$

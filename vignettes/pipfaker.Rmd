@@ -29,7 +29,7 @@ The fake data set called `fk_micro` was generated using 20 random surveys from `
 ```{r raw}
 micro_raw_pip <- fk_micro
 
-mean_welf <- mean(micro_raw_pip$welfare, w = micro_raw_pip$weight)
+mean_welf <- weighted.mean(micro_raw_pip$welfare, w = micro_raw_pip$weight)
 mean_welf
 ```
 
@@ -40,7 +40,7 @@ The fake data set called `fk_cache_micro` was generated using 20 random surveys 
 ```{r cache}
 micro_cache_pip <- fk_cache_micro
 
-mean_welf <- mean(micro_cache_pip$welfare_ppp, w = micro_cache_pip$weight)
+mean_welf <- weighted.mean(micro_cache_pip$welfare_ppp, w = micro_cache_pip$weight)
 mean_welf
 ```
 
@@ -50,12 +50,10 @@ This can be replicated for group, bin and imputed data with: `fk_cache_group`, `
 
 This package also includes a function to recreates a fake (and smaller) version of the PIP release folder that includes PIP `estimations`, `_aux` and `survey_data`. It can be recreated either by using data from a specific release folder path (input_path) or using the fixed fake data incorporated in the package.
 
-```{r pip}
-# Without input path
-fk_pip(output_path = getwd())
-unlink("20240627_2017_01_02_PROD", recursive = TRUE)
+The full release-folder recipe requires network access and the package versions documented by `fk_pip()`. Choose an existing output directory for the generated release.
 
-# With input path (DO NOT TEST --> Still need checking)
-# fk_pip(output_path = getwd(), input_path = "E:\PIP\pipapi_data\20240627_2017_01_02_PROD") 
+```{r pip, eval=FALSE}
+output <- tempfile("pip-fixtures-")
+dir.create(output)
+fk_pip(output_path = output)
 ```
-
