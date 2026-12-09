@@ -6,8 +6,7 @@ template:
     navbar-bg: '#102a43'
 home:
   title: Generate synthetic PIP test data
-  description: Create synthetic fixtures for supported distribution and storage formats, and use
-    them to exercise development and testing workflows.
+  description: Experimental synthetic datasets and fixtures. PIP integration is in progress.
 navbar:
   light_switch: false
   bg: dark
@@ -24,7 +23,7 @@ navbar:
     - github
   components:
     ecosystem:
-      text: PIP ecosystem
+      text: MetaPIP · Ecosystem
       href: https://pip-technical-team.github.io/metapip/
 reference:
 - title: Release fixtures

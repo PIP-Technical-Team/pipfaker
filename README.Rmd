@@ -20,14 +20,11 @@ knitr::opts_chunk$set(
 
 The goal of this package is to provide users who would like to use (or generate) *fake* [PIP](https://pip.worldbank.org/) data in several formats (raw or cache) and distribution types (micro, group, bin or imputed).
 
+**In progress.** Integration with the current PIP ecosystem is incomplete. Use the bundled examples in a separate R library for experimentation. For normal PIP setup, exclude pipfaker in [MetaPIP’s setup guide](https://pip-technical-team.github.io/metapip/articles/getting-started.html).
+
 ## Installation
 
-You can install the development version of pipfaker from [GitHub](https://github.com/) with:
-
-``` r
-# install.packages("pak")
-pak::pak("PIP-Technical-Team/pipfaker")
-```
+See the [isolated installation instructions](https://pip-technical-team.github.io/pipfaker/#installation).
 
 ## Example
 
