@@ -1,0 +1,106 @@
+# Generate synthetic PIP test data
+
+pipfaker · Testing
+
+Create synthetic fixtures for supported distribution and storage
+formats, and use them to exercise development and testing workflows.
+
+[Start here](#start-here)[Function
+reference](https://pip-technical-team.github.io/pipfaker/reference/index.md)
+
+## Start here
+
+Use the bundled microdata for an offline example. The weighted mean uses
+the synthetic welfare values and their observation weights.
+
+``` r
+
+survey <- pipfaker::fk_micro
+weighted.mean(survey$welfare, survey$weight, na.rm = TRUE)
+```
+
+## Guides and reference
+
+### [Synthetic datasets](https://pip-technical-team.github.io/pipfaker/reference/index.md)
+
+Find the bundled raw and cache datasets.
+
+### [Fixture walkthrough](https://pip-technical-team.github.io/pipfaker/articles/pipfaker.md)
+
+Read the guide to testing with generated data.
+
+### [Release-folder fixtures](https://pip-technical-team.github.io/pipfaker/reference/fk_pip.md)
+
+Check the additional package, network and output-directory requirements.
+
+## Bundled fixtures
+
+| Distribution | Raw survey | Cached survey      |
+|--------------|------------|--------------------|
+| Microdata    | `fk_micro` | `fk_cache_micro`   |
+| Grouped      | —          | `fk_cache_group`   |
+| Binned       | —          | `fk_cache_bin`     |
+| Imputed      | —          | `fk_cache_imputed` |
+
+## Installation
+
+For a coordinated installation, use the [MetaPIP setup
+guide](https://pip-technical-team.github.io/metapip/articles/getting-started.html).
+
+# Package index
+
+## Release fixtures
+
+- [`fk_pip()`](https://pip-technical-team.github.io/pipfaker/reference/fk_pip.md)
+  : Fake PIP data for API
+
+## Synthetic data
+
+- [`datt`](https://pip-technical-team.github.io/pipfaker/reference/datt.md)
+  : Group data from Datt (1998)
+- [`fk_cache_bin`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_bin.md)
+  : Bin data (cache)
+- [`fk_cache_bin_gen()`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_bin_gen.md)
+  : Fake data generator for cache bin data
+- [`fk_cache_group`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_group.md)
+  : Group data (cache)
+- [`fk_cache_group_gen()`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_group_gen.md)
+  : Fake data generator for cache group
+- [`fk_cache_imputed`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_imputed.md)
+  : Imputed survey data (cache)
+- [`fk_cache_imputed_gen()`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_imputed_gen.md)
+  : Fake data generator for cache imputed
+- [`fk_cache_micro`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_micro.md)
+  : Micro survey data (cache)
+- [`fk_cache_micro_gen()`](https://pip-technical-team.github.io/pipfaker/reference/fk_cache_micro_gen.md)
+  : Fake data generator for cache micro
+- [`fk_micro`](https://pip-technical-team.github.io/pipfaker/reference/fk_micro.md)
+  : Micro survey data (raw)
+- [`fk_micro_gen()`](https://pip-technical-team.github.io/pipfaker/reference/fk_micro_gen.md)
+  : Fake data generator for raw micro
+- [`fk_svy_gen_load()`](https://pip-technical-team.github.io/pipfaker/reference/fk_svy_gen_load.md)
+  : Function to write new fake survey in \`survey_data\` folder
+- [`fk_uniq()`](https://pip-technical-team.github.io/pipfaker/reference/fk_uniq.md)
+  : Fake data.table with unique values from specific survey
+
+## Other functions and data
+
+- [`copy_dirs()`](https://pip-technical-team.github.io/pipfaker/reference/copy_dirs.md)
+  : Copy files from a folder
+- [`del_files()`](https://pip-technical-team.github.io/pipfaker/reference/del_files.md)
+  : Delete files that do not have an specific extension
+- [`gen_welf()`](https://pip-technical-team.github.io/pipfaker/reference/gen_welf.md)
+  : Function to generate a fake welfare vector
+- [`is_remote_installed()`](https://pip-technical-team.github.io/pipfaker/reference/is_remote_installed.md)
+  : Test if specific branch is installed
+- [`load_files_pip()`](https://pip-technical-team.github.io/pipfaker/reference/load_files_pip.md)
+  : Load data from files in PIP drive
+- [`load_svys()`](https://pip-technical-team.github.io/pipfaker/reference/load_svys.md)
+  : Load random surveys
+
+# Articles
+
+### All vignettes
+
+- [pipfaker: generate fake PIP
+  data](https://pip-technical-team.github.io/pipfaker/articles/pipfaker.md):
