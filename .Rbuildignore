@@ -7,3 +7,5 @@
 ^README\.Rmd$
 ^pkgdown$
 ^_pkgdown\.yml$
+^AGENTS\.md$
+^CLAUDE\.md$
